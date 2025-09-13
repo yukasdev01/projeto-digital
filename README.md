@@ -1,6 +1,6 @@
 🌤️ App de Clima
 
-Nome dos participantes: pedro yukas pinheiro gomes e Gislaide Almeida
+Nome dos participantes 👨‍💻👨‍💻 : pedro yukas pinheiro gomes e Gislaide Almeida
 
 Um aplicativo simples e moderno de previsão do tempo, desenvolvido em HTML, CSS e JavaScript, que consome a API do OpenWeatherMap
 .
@@ -28,19 +28,26 @@ Ele permite buscar informações climáticas de qualquer cidade do mundo em temp
 📸 Demonstração
 
 🔎 Tela inicial com busca de cidade
+<img width="1143" height="711" alt="image" src="https://github.com/user-attachments/assets/e82aa731-cc50-4819-940e-d483e65cb761" />
+
 🔎 Exibição da previsão do tempo atual
-🔎 Blocos adicionais com qualidade do ar e horários do sol
+   <img width="1153" height="873" alt="image" src="https://github.com/user-attachments/assets/e5a8f3d1-aff7-43f0-849a-83585108e58e" />
+   
 🔎 Previsão semanal de 5 dias
+<img width="1252" height="197" alt="image" src="https://github.com/user-attachments/assets/d6f3777e-b35e-46f2-b0fc-cc6c4fe397d2" />
 
-(Adicione prints/screenshots do app aqui depois que rodar no navegador)
 
-🛠️ Tecnologias Utilizadas
 
-HTML5 → Estrutura do app
 
-CSS3 → Estilização da interface
+## 🛠️ Tecnologias Utilizadas
 
-JavaScript (ES6+) → Lógica e integração com a API
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/OpenWeatherMap-FF9800?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="OpenWeatherMap"/>
+</p>
+
 
 OpenWeatherMap API
  → Dados de clima, poluição e previsão
@@ -83,9 +90,4 @@ Nascer do sol: 06:05
 Pôr do sol: 18:20
 
 Previsão dos próximos 5 dias
-
-
-
-📄 Licença
-
 Este projeto está sob a licença MIT – você pode usá-lo e modificá-lo livremente.
