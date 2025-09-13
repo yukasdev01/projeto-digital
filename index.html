@@ -7,14 +7,43 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>Clima Agora</h1>
-    <input type="text" id="cityInput" placeholder="Digite o nome da cidade" />
-    <button onclick="getWeather()">Buscar</button>
+  <div class="app-container">
 
-    <div id="weatherResult" class="weather-box">
-      <!-- Resultado aqui -->
+    <!-- Barra de busca -->
+    <div class="search-bar">
+      <input type="text" id="cityInput" placeholder="Digite o nome da cidade" />
+      <button onclick="getWeather()">Buscar</button>
     </div>
+
+    <!-- Bloco principal -->
+    <div class="weather-main" id="weatherMain">
+      <div class="temp">--°C</div>
+      <div class="location">Cidade</div>
+      <div class="desc">Descrição</div>
+      <img id="weatherIcon" src="" alt="" style="display:none;"/>
+      <div class="minmax">--° / --°</div>
+    </div>
+
+    <!-- Blocos adicionais -->
+    <div class="weather-info">
+      <div class="info-card">
+        <h3>Qualidade do Ar</h3>
+        <p class="big" id="airQuality">--</p>
+        <span id="airStatus">Indisponível</span>
+      </div>
+
+      <div class="info-card">
+        <h3>Horário do Sol</h3>
+        <p id="sunrise">🌅 --:--</p>
+        <p id="sunset">🌇 --:--</p>
+      </div>
+    </div>
+
+    <!-- Previsão semanal -->
+    <div class="forecast" id="forecast">
+      <!-- preenchido via JS -->
+    </div>
+
   </div>
 
   <script src="script.js"></script>
